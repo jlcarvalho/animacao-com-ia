@@ -11,7 +11,7 @@ const ESTILOS = [
 ];
 const W = 1080, H = 1920, FPS = 30;
 
-const moldura = ref(null), estilo = ref('boneco'), t = ref(2.4), dura = ref(8), tocando = ref(false), estado = ref('carregando');
+const moldura = ref(null), estilo = ref('colagem'), t = ref(2.4), dura = ref(8), tocando = ref(false), estado = ref('carregando');
 const cena = shallowRef(null);
 const quadro = computed(() => String(Math.round(t.value * FPS)).padStart(4, '0'));
 let ctx, pedido = 0, raf = 0, antes = 0, visivel = true, vigia, medida;
