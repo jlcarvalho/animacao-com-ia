@@ -52,20 +52,11 @@ O texto e o código também foram feitos com agentes. [Como este curso foi feito
 
 ## E os cursos pagos?
 
-Este é uma alternativa aberta a eles. O mais conhecido é o do [Adriano Binhara](https://adrianobinhara.com/workshop-animacao-com-ia/). Não fizemos o curso dele: a comparação saiu da página de venda, em 12 de dezembro de 2026.
+Este é uma alternativa aberta a eles: grátis, em texto, com exercícios e com código que você pode copiar, mudar e até vender, pela licença MIT.
 
-| | Curso do Binhara | Este |
-|---|---|---|
-| Preço | R$ 99,90 com o kit, R$ 9,90 só a aula, no lote daquele dia | grátis |
-| Formato | aula em vídeo | texto, código e exercícios |
-| Suporte | por e-mail | as [issues](https://github.com/jlcarvalho/animacao-com-ia/issues), quando alguém puder |
-| Formatos ou estilos prontos | 20 | 12 |
-| Tamanho do kit | "mais de 280 arquivos" | bem menor, dá para ler inteiro |
-| Voz grátis | sim | sim |
-| Posta sozinho nas redes | sim | não, e a [aula 12](12-publicar.md) mostra os caminhos |
-| Código aberto, para copiar e vender | não vimos na página | sim, licença MIT |
+Ele tem dois limites. O suporte é pelas [issues](https://github.com/jlcarvalho/animacao-com-ia/issues), quando alguém puder responder. E o kit não posta sozinho nas redes, mas a [aula 12](12-publicar.md) mostra os caminhos.
 
-Se você aprende melhor vendo alguém fazer, o dele é em vídeo. Se prefere abrir, mexer e quebrar, fique aqui.
+Se você aprende melhor vendo alguém fazer, um curso em vídeo pode servir mais. Se prefere abrir, mexer e quebrar, fique aqui.
 
 ## Faça
 

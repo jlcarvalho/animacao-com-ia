@@ -44,8 +44,8 @@ function adaptar(md) {
 
 export default defineConfig({
   lang: 'pt-BR',
-  title: 'Animação com IA',
-  titleTemplate: ':title · Animação com IA, curso aberto',
+  title: 'Vídeos com agentes de IA',
+  titleTemplate: ':title · Vídeos com agentes de IA, curso aberto',
   description: 'Curso aberto, em português, para fazer vídeos animados e narrados com Claude ou Codex, do tema à publicação.',
   base: BASE,
   cleanUrls: true,
@@ -54,7 +54,7 @@ export default defineConfig({
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: BASE + 'icone.svg' }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:title', content: 'Animação com IA: curso aberto' }],
+    ['meta', { property: 'og:title', content: 'Vídeos com agentes de IA: curso aberto' }],
     ['meta', { property: 'og:description', content: 'Aprenda a fazer vídeos animados com Claude ou Codex. 19 aulas, um kit que roda no seu computador e 12 estilos. Grátis.' }],
     ['meta', { property: 'og:image', content: 'https://jlcarvalho.github.io' + BASE + 'capa.jpg' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],

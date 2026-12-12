@@ -1,4 +1,4 @@
-# Animação com IA: curso aberto
+# Vídeos com agentes de IA: curso aberto
 
 Aprenda a fazer vídeos animados e narrados com Claude ou Codex, do tema à publicação. Em português, grátis e de código aberto.
 
@@ -68,7 +68,7 @@ Ou peça ao agente: *"Clone github.com/jlcarvalho/animacao-com-ia, leia o AGENTS
 
 [Jean Lucas de Carvalho](https://github.com/jlcarvalho), com a experiência e as decisões, e agentes de IA, com o texto, o código e os desenhos. [Como este curso foi feito](apendices/como-este-curso-foi-feito.md) conta a parte de cada um.
 
-É uma alternativa aberta a cursos pagos do mesmo assunto. A [comparação com o mais conhecido](aulas/00-comece-aqui.md#e-os-cursos-pagos) está na primeira aula.
+É uma alternativa aberta a cursos pagos do mesmo assunto.
 
 ## Licença
 

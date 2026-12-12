@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Curso aberto de animação com IA: aulas em português, kit de código e exemplos prontos.",
+  "description": "Curso aberto de vídeos com agentes de IA: aulas em português, kit de código e exemplos prontos.",
   "license": "MIT",
   "engines": {
     "node": ">=20"

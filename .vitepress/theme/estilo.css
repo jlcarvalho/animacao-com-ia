@@ -24,7 +24,7 @@ body { font-size: 17px; -webkit-font-smoothing: antialiased; }
 ::selection { background: #BFE0F5; color: #16181D; }
 :focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; border-radius: 3px; }
 
-.VPNavBarTitle .title { font: 750 18px/1 Archivo; font-stretch: 112%; letter-spacing: -.01em; }
+.VPNavBarTitle .title { font: 750 15px/1 Archivo; letter-spacing: -.01em; white-space: nowrap; }
 .VPSidebarItem.level-0 > .item > .text { font: 700 14px/1.6 Archivo; color: var(--tinta); }
 
 /* Furos */

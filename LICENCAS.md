@@ -12,7 +12,7 @@
 
 **O vídeo que você fizer com o kit é seu.** Não precisa citar este curso.
 
-Crédito sugerido para o texto: *"Animação com IA, curso aberto", de Jean Lucas de Carvalho, CC BY 4.0, github.com/jlcarvalho/animacao-com-ia*.
+Crédito sugerido para o texto: *"Vídeos com agentes de IA, curso aberto", de Jean Lucas de Carvalho, CC BY 4.0, github.com/jlcarvalho/animacao-com-ia*.
 
 ## O que o kit baixa e não está aqui dentro
 

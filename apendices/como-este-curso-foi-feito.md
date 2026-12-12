@@ -25,7 +25,7 @@ Porque eles não são só do Jean. Dá para contar o que aprendemos sem expor o 
 
 ## E o curso do Adriano Binhara?
 
-Foi o ponto de partida. A página de venda dele nos deu a lista de assuntos que um curso desses precisa cobrir. Não compramos e não copiamos nada de lá. A comparação está na [aula 0](../aulas/00-comece-aqui.md#e-os-cursos-pagos).
+Foi o ponto de partida. A página de venda dele nos deu a lista de assuntos que um curso desses precisa cobrir. Não compramos e não copiamos nada de lá.
 
 ## Achou um erro?
 

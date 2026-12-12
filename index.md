@@ -1,7 +1,7 @@
 ---
 layout: page
 sidebar: false
-title: Animação com IA, curso aberto
+title: Vídeos com agentes de IA, curso aberto
 titleTemplate: false
 ---
 
