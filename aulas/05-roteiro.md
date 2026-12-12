@@ -95,6 +95,7 @@ O `id` é como a cena se refere a ela. Não mude depois.
 
 ## Experimente
 
+- Peça o mesmo roteiro ao Sonnet 5.5 e ao Opus 5.5, com o mesmo material. Embaralhe e leia em voz alta, sem saber qual é qual. Num teste nosso, o mesmo trecho custou o dobro no Opus e mais de quatro vezes no Fable 5.2. Se no seu perfil o barato empata, fique com ele.
 - Conte a história de trás para a frente: comece pelo rato sem rabo.
 - Escreva a mesma história com metade das palavras. Quase sempre fica melhor.
 - Peça uma versão "como minha avó contaria" e roube duas frases dela.

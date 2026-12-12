@@ -68,6 +68,7 @@ Depois siga a skill do zero com outro tema, para eu ver se ela funciona.
 O agente relê a conversa inteira a cada resposta. Fizemos um vídeo numa sessão só, de quase duas horas, para comparar com o processo em etapas. Saiu **2,6 vezes mais caro**.
 
 - Comece uma conversa nova a cada etapa.
+- Escolha o modelo por etapa: o melhor para animar, um mais barato para o roteiro, se no seu perfil ele der conta. A [aula 1](01-como-pedir.md#qual-modelo-usar) diz quais.
 - Entregue só o recorte. Quem grava a voz precisa do roteiro, e não das trinta páginas de pesquisa.
 - Veja onde o tempo vai antes de acelerar. De 202 passos que um agente deu num vídeo, **dois** eram escrever a animação. Uns noventa eram procurar imagem.
 

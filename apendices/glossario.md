@@ -22,6 +22,7 @@ Só o que aparece nas aulas. Para o resto, pergunte ao agente: "explique [termo]
 | **Licença** | o texto que diz o que você pode fazer com a obra de outra pessoa |
 | **LUFS** | volume como a gente percebe. Quanto mais perto de zero, mais alto |
 | **Mediana** | o valor do meio. Metade fica acima, metade abaixo. Não se engana com um campeão |
+| **Modelo** | a inteligência que o agente usa por dentro, como o Claude Opus 5.5 ou o GPT-6.3 Astra. O agente é o programa, e o modelo dá para trocar |
 | **mp4** | o formato de vídeo que todas as redes aceitam |
 | **Raiz** | a pasta principal do projeto, a que contém todas as outras |
 | **Render** | transformar a cena em arquivo de vídeo, foto por foto |

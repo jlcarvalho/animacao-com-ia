@@ -39,6 +39,22 @@ O agente preenche o que você não disse com a média de tudo o que já viu. É 
 
 O segundo não usa nenhum termo técnico. Ele só diz **o formato, a duração, uma referência, o que se vê no começo e o que se vê no fim**. O que você não souber, deixe em aberto de propósito: "o meio eu não sei, me dê três ideias".
 
+## Qual modelo usar
+
+Claude Code e Codex são os programas. Dentro de cada um, você escolhe o **modelo**, que é quem pensa e escreve. O que recomendamos em 12 de dezembro de 2026:
+
+| Para | Modelo | Por quê |
+|---|---|---|
+| Animar, montar e corrigir o vídeo | **Claude Opus 5.5**, no Claude Code, ou **GPT-6.3 Astra**, no Codex | são os melhores de hoje para este tipo de vídeo |
+| Escrever o roteiro | teste um mais barato, como o **Claude Sonnet 5.5** | às vezes basta, e custa metade do Opus. Depende do seu perfil: [compare na aula 5](05-roteiro.md#experimente) |
+| Funciona, mas não compensa | **Claude Fable 5.2** | custa o dobro do Opus por token, e no plano Pro é [pago à parte](https://claude.com/pricing) |
+
+O Opus 5.5 [já vem escolhido](https://code.claude.com/docs/en/model-config) no Claude Code. O Astra [saiu em 11 de dezembro](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra), para o plano Plus e os maiores, e está sendo liberado aos poucos: se ele não aparece para você, espere uns dias. Ele também assiste a vídeo e ouve áudio. Entregue o mp4 pronto e pergunte o que ele mudaria.
+
+Para trocar, digite `/model` no Claude Code ou no Codex. No aplicativo, o menu fica junto da caixa de mensagem. Os preços estão na [aula 17](17-quanto-custa.md#o-modelo).
+
+Esta tabela vai envelhecer depressa. Quando sair um modelo novo, dê a ele e ao que você usa a **mesma** cena de 5 segundos, com o mesmo material, e fique com o que você preferir na tela.
+
 ## Ferramenta nova sai toda semana
 
 Quando você ler isto, já vai existir voz melhor e programa novo. Peça ao agente para procurar e testar por você:

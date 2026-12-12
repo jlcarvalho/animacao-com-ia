@@ -13,6 +13,8 @@ Quero fazer um vídeo vertical de 30 segundos, animado em código, com narraçã
 Não tenho nada instalado. O que você precisa de mim, o que vai instalar e quanto custa?
 ```
 
+Se ele deixar escolher o modelo, vá de **Opus 5.5** no Claude Code ou de **GPT-6.3 Astra** no Codex. O porquê está na [aula 1](01-como-pedir.md#qual-modelo-usar).
+
 Ele vai perguntar o tema, dizer o que instala e começar a trabalhar. Você pode seguir nessa conversa até ter um vídeo.
 
 O curso serve para o passo seguinte: fazer um vídeo que fique do jeito que **você** imaginou, e conseguir fazer o próximo.

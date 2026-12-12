@@ -13,13 +13,30 @@ O kit é de graça e roda na sua máquina. O que pode custar é o agente, a voz 
 | Opção | Preço | O que saber |
 |---|---|---|
 | **Claude Code** | US$ 20 por mês, no [Pro](https://claude.com/pricing) | não vem no plano grátis |
-| **Codex** | grátis com limite; Go US$ 8, Plus US$ 20 ([planos](https://learn.chatgpt.com/docs/pricing.md)) | no grátis e no Go, só no aplicativo de computador, que está sendo liberado aos poucos. No terminal e no editor, a partir do Plus |
+| **Codex** | grátis com limite; Go US$ 8, Plus US$ 20 ([planos](https://learn.chatgpt.com/docs/pricing.md)) | no grátis e no Go, só no aplicativo de computador, que está sendo liberado aos poucos, e com um modelo menor, o GPT-6 Luna. No terminal e no editor, a partir do Plus |
 | **Antigravity**, do Google | [grátis](https://antigravity.google/pricing) | cota semanal, e o Google não diz o número |
 | **OpenCode** | grátis com [alguns modelos](https://opencode.ai/docs/zen/), por tempo limitado | programa aberto. Alguns modelos grátis usam o que você envia para treino |
 
 Muito tutorial ainda manda usar o Gemini CLI com login grátis do Google. Para conta pessoal, isso [acabou em junho de 2026](https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals?hl=en).
 
 Antes de assinar, compare o preço no site e no celular. Às vezes são diferentes.
+
+### O modelo
+
+Quais usar para quê está na [aula 1](01-como-pedir.md#qual-modelo-usar). O preço de tabela, por milhão de tokens, que são os pedaços de palavra que ele lê e escreve:
+
+| Modelo | Lê | Escreve | Onde |
+|---|---|---|---|
+| **Claude Opus 5.5** | US$ 4 | US$ 20 | Claude Code, a partir do Pro |
+| **GPT-6.3 Astra** | US$ 8 | US$ 40 | Codex, a partir do Plus |
+| **Claude Sonnet 5.5** | US$ 2 | US$ 10 | Claude Code, a partir do Pro |
+| **Claude Fable 5.2** | US$ 8 | US$ 40 | Claude Code. No Pro, é [pago à parte](https://claude.com/pricing) |
+
+Fontes: [Claude](https://platform.claude.com/docs/en/about-claude/pricing) e [OpenAI](https://developers.openai.com/api/docs/models/gpt-6.3-astra).
+
+Com plano mensal você não paga por token, mas o modelo decide quanto o limite rende. No Plus, a OpenAI [estima](https://learn.chatgpt.com/docs/pricing.md) de 18 a 150 mensagens a cada cinco horas com o Astra, e de 350 a 3.000 com o Luna.
+
+O Astra e o Fable têm o mesmo preço de tabela. Só que o Astra já vem no plano de US$ 20 do Codex. No de US$ 20 da Claude, o que vem é o Opus, pela metade do preço do Fable.
 
 ## A voz
 
