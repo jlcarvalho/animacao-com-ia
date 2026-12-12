@@ -1,0 +1,173 @@
+/* Papel de animador: folha clara, furos no alto, lápis azul para rascunhar e vermelho para corrigir. */
+:root {
+  --papel: #F7F9FA; --papel-2: #EDF2F5; --tinta: #16181D; --tinta-2: #4B5560; --risco: #D3DDE3;
+  --azul: #1F6FB2; --azul-claro: #8CC3E8; --azul-papel: #E9F3FA; --vermelho: #C23320; --vermelho-papel: #FCEDEA;
+
+  --vp-font-family-base: Atkinson, system-ui, sans-serif;
+  --vp-font-family-mono: 'Atkinson Mono', ui-monospace, Menlo, monospace;
+  --vp-c-bg: var(--papel); --vp-c-bg-alt: var(--papel-2); --vp-c-bg-elv: #FFFFFF; --vp-c-bg-soft: var(--papel-2);
+  --vp-c-text-1: var(--tinta); --vp-c-text-2: var(--tinta-2); --vp-c-text-3: #65707B;
+  --vp-c-divider: var(--risco); --vp-c-gutter: var(--risco); --vp-c-border: #B9C7D0;
+  --vp-c-brand-1: var(--azul); --vp-c-brand-2: #195C94; --vp-c-brand-3: var(--azul); --vp-c-brand-soft: var(--azul-papel);
+  --vp-code-block-bg: #EDF2F5; --vp-code-bg: #E6EDF1; --vp-code-color: var(--tinta);
+  --vp-nav-logo-height: 24px;
+  --risquinho: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 20'%3E%3Cpath d='M2 11c5-8 9 8 15 0s8 6 15-4' fill='none' stroke='%23000' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+/* No escuro, a mesa de luz: em volta apagado, e a folha acesa. */
+.dark {
+  --papel: #14181C; --papel-2: #1B2127; --tinta: #EAF0F3; --tinta-2: #B2BEC7; --risco: #303942;
+  --azul: #8CC3E8; --azul-claro: #3F7FAF; --azul-papel: #182A38; --vermelho: #FF8A75; --vermelho-papel: #351D1A;
+  --vp-c-bg-elv: #20272E; --vp-c-text-3: #93A0AA; --vp-c-border: #46525D; --vp-c-brand-2: #B3D9F2;
+  --vp-code-block-bg: #1B2127; --vp-code-bg: #262E36;
+}
+body { font-size: 17px; -webkit-font-smoothing: antialiased; }
+::selection { background: #BFE0F5; color: #16181D; }
+:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; border-radius: 3px; }
+
+.VPNavBarTitle .title { font: 750 18px/1 Archivo; font-stretch: 112%; letter-spacing: -.01em; }
+.VPSidebarItem.level-0 > .item > .text { font: 700 14px/1.6 Archivo; color: var(--tinta); }
+
+/* Furos */
+.furos { display: flex; align-items: center; justify-content: center; gap: 46px; position: relative; margin: 0 0 34px; }
+.furos i { display: block; background: var(--papel-2); box-shadow: inset 0 1px 2px rgb(0 0 0 / .28), 0 0 0 1px var(--risco); }
+.furos .rasgo { width: 46px; height: 13px; border-radius: 7px; }
+.furos .furo { width: 17px; height: 17px; border-radius: 50%; }
+.furos .quadro { position: absolute; right: 0; font: 500 13px/1 var(--vp-font-family-mono); color: var(--azul); }
+
+/* Texto das aulas */
+.vp-doc { font-size: 17px; line-height: 1.65; }
+.vp-doc h1 { font: 800 clamp(30px, 4.4vw, 44px)/1.08 Archivo; font-stretch: 108%; letter-spacing: -.02em; text-wrap: balance; margin-bottom: 22px; }
+.vp-doc h2 { font: 750 25px/1.25 Archivo; letter-spacing: -.01em; border-top: 0; padding-top: 0; margin: 52px 0 14px; text-wrap: balance; }
+.vp-doc h3 { font: 700 19px/1.35 Archivo; margin-top: 32px; }
+.vp-doc p, .vp-doc li { max-width: 68ch; text-wrap: pretty; }
+.vp-doc a { text-underline-offset: 3px; text-decoration-thickness: 1px; font-weight: 500; }
+.vp-doc blockquote { border: 0; padding: 4px 0 4px 26px; margin: 22px 0; position: relative; }
+.vp-doc blockquote::before { content: '“'; position: absolute; left: 0; top: 2px; font: 700 44px/1 Shantell; color: var(--azul-claro); }
+.vp-doc blockquote > p { font-size: 19px; color: var(--tinta); }
+.vp-doc table { display: table; width: 100%; border-collapse: collapse; font-size: 16px; }
+.vp-doc tr, .vp-doc tr:nth-child(2n) { background: none; border-top: 1px solid var(--risco); }
+.vp-doc th, .vp-doc td { border: 0; padding: 10px 14px 10px 0; text-align: left; vertical-align: top; }
+.vp-doc th { background: none; color: var(--tinta-2); font: 650 14px/1.4 Archivo; }
+.vp-doc img { border-radius: 6px; }
+
+/* Os três lápis: azul pede, vermelho experimenta, tinta faz. */
+.vp-doc h2[id='peça'], .vp-doc h2[id='monte-o-seu-pedido'], .vp-doc h2[id='experimente'], .vp-doc h2[id='faça'], .vp-doc h2[id='faça-o-projeto-final'] { font: 800 29px/1.2 Shantell; letter-spacing: 0; }
+.vp-doc h2[id='peça'], .vp-doc h2[id='monte-o-seu-pedido'] { color: var(--azul); }
+.vp-doc h2[id='experimente'] { color: var(--vermelho); }
+.vp-doc h2[id='experimente'] ~ ul { list-style: none; padding-left: 30px; }
+.vp-doc h2[id='experimente'] ~ ul > li { position: relative; margin: 10px 0; }
+.vp-doc h2[id='experimente'] ~ ul > li::before { content: ''; position: absolute; left: -29px; top: .5em; width: 17px; height: 10px; background: var(--vermelho); -webkit-mask: var(--risquinho) center / contain no-repeat; mask: var(--risquinho) center / contain no-repeat; }
+
+/* O nosso pedido, dobrado: primeiro a pessoa escreve o dela. */
+.vp-doc details { border: 1.5px dashed var(--azul-claro); border-radius: 10px; margin: 22px 0; padding: 0 22px; }
+.vp-doc details > summary { font: 700 17px/1.4 Archivo; color: var(--azul); cursor: pointer; padding: 14px 0; margin: 0; }
+.vp-doc details[open] { padding-bottom: 8px; }
+.vp-doc details > :last-child { margin-bottom: 14px; }
+.vp-doc details > summary:last-child, .vp-doc details:not([open]) > summary { margin-bottom: 0; }
+.vp-doc details div.language-text { margin: 4px 0 14px; }
+
+/* Bloco de texto é pedido para o agente: escrito a lápis azul, e quebra a linha. */
+.vp-doc div.language-text { background: var(--azul-papel); border: 1.5px solid var(--azul-claro); border-radius: 10px; }
+.vp-doc div.language-text pre { padding: 18px 0 16px; overflow: visible; }
+.vp-doc div.language-text code { white-space: pre-wrap; font: 400 16.5px/1.6 var(--vp-font-family-base); padding: 0 60px 0 22px; width: auto; min-width: 0; }
+.vp-doc div.language-text code .line span { color: var(--tinta) !important; }
+.vp-doc [class*='language-'] > span.lang { display: none; }
+.vp-doc thead:not(:has(th:not(:empty))) { display: none; }
+.vp-doc [class*='language-'] code { font-size: 14.5px; }
+.vp-doc [class*='language-'] > button.copy { opacity: 1; }
+
+/* Capa */
+.VPPage { max-width: none; }
+.capa { max-width: 1240px; margin: 0 auto; padding: 48px 32px 96px; }
+.capa h1, .capa h2 { font-family: Archivo; color: var(--tinta); text-wrap: balance; }
+.capa h1 { font-weight: 850; font-stretch: 116%; font-size: clamp(38px, 5.1vw, 70px); line-height: 1.1; letter-spacing: -.028em; }
+.capa h2 { font-weight: 800; font-stretch: 108%; font-size: clamp(26px, 3vw, 36px); line-height: 1.12; letter-spacing: -.018em; }
+.capa a { color: var(--azul); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.capa p, .capa li, .capa dd { text-wrap: pretty; }
+.abertura { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 400px); gap: 64px; align-items: start; }
+.capa h1 span { position: relative; white-space: nowrap; }
+.capa h1 .azul { color: var(--azul); }
+.capa h1 svg { position: absolute; left: -1%; bottom: -.1em; width: 102%; height: .16em; overflow: visible; fill: none; stroke: currentColor; stroke-width: 5; stroke-linecap: round; }
+.capa h1 svg path { vector-effect: non-scaling-stroke; }
+.guia { font-size: 20px; line-height: 1.5; color: var(--tinta-2); margin: 28px 0 32px; max-width: 54ch; }
+.pedido { background: var(--azul-papel); border: 1.5px solid var(--azul-claro); border-radius: 12px; padding: 20px 24px 18px; max-width: 640px; }
+.pedido h2 { font: 800 22px/1.2 Shantell; letter-spacing: 0; color: var(--azul); }
+.pedido pre { white-space: pre-wrap; font: 400 17px/1.55 var(--vp-font-family-base); margin: 10px 0 16px; color: var(--tinta); }
+.pedido .rodape { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 15px; color: var(--tinta-2); }
+.pedido button, .porta { font: 700 16px/1 Archivo; border-radius: 8px; padding: 12px 18px; cursor: pointer; transition: transform .12s ease-out; }
+.pedido button { background: var(--azul); color: var(--papel); min-width: 98px; }
+.pedido button:active, .porta:active { transform: scale(.97); }
+.portas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
+.capa a.porta { background: var(--tinta); color: var(--papel); text-decoration: none; padding: 15px 22px; }
+.capa a.porta.leve { background: none; color: var(--tinta); box-shadow: inset 0 0 0 1.5px var(--tinta); }
+
+/* A folha com o desenho fica clara nos dois temas: é ela que está acesa. */
+.palco { margin: 0; }
+.folha { --papel-2: #DCE5EA; --risco: #C4D1D8; background: #FFFFFF; color: #16181D; border-radius: 10px; padding: 16px 16px 12px; box-shadow: 0 1px 0 #C4D1D8, 0 18px 40px -22px rgb(20 40 60 / .45); }
+.dark .folha { box-shadow: 0 0 70px -10px rgb(140 195 232 / .35); }
+.folha .furos { margin-bottom: 14px; gap: 34px; }
+.moldura { position: relative; aspect-ratio: 9 / 16; overflow: hidden; background: #F1F5F7; border-radius: 3px; --escala: .3; }
+.moldura .raiz { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; transform: scale(var(--escala)); transform-origin: 0 0; background: #fff; line-height: normal; }
+.moldura .espera { visibility: hidden; }
+.moldura .aviso { padding: 24px; }
+.mesa { display: flex; align-items: center; gap: 12px; padding-top: 12px; }
+.tocar { width: 40px; height: 40px; flex: none; display: grid; place-items: center; border-radius: 50%; background: #16181D; }
+.tocar svg { width: 16px; fill: #fff; }
+.mesa input { flex: 1; min-width: 0; accent-color: #1F6FB2; height: 24px; cursor: ew-resize; }
+.mesa output { font: 500 13px/1 var(--vp-font-family-mono); color: #1F6FB2; white-space: nowrap; }
+.estilos { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+.estilos button { font: 600 14px/1 Atkinson; padding: 9px 11px; border-radius: 6px; color: var(--tinta-2); box-shadow: inset 0 0 0 1px var(--risco); }
+.estilos button:hover { color: var(--tinta); box-shadow: inset 0 0 0 1px var(--tinta-2); }
+.estilos button[aria-pressed='true'] { background: var(--tinta); color: var(--papel); box-shadow: none; }
+.palco figcaption { margin-top: 14px; font-size: 15px; line-height: 1.5; color: var(--tinta-2); }
+
+/* Lista de aulas como folha de exposição: uma linha por quadro. */
+.plano, .prova, .kit { margin-top: 104px; }
+.plano > p { margin: 10px 0 26px; font-size: 18px; color: var(--tinta-2); }
+.plano table { width: 100%; border-collapse: collapse; font-size: 17px; }
+.plano th { text-align: left; font: 650 14px/1.4 Archivo; color: var(--tinta-2); padding: 8px 20px 8px 0; }
+.plano td { border-top: 1px solid var(--risco); padding: 11px 20px 11px 0; vertical-align: baseline; line-height: 1.4; }
+.plano td:last-child { color: var(--tinta-2); width: 46%; }
+.plano .num { font: 500 15px/1 var(--vp-font-family-mono); color: var(--azul); width: 72px; }
+.plano a { font-weight: 650; text-decoration-color: transparent; color: var(--tinta); }
+.plano tr:hover a { text-decoration-color: currentColor; color: var(--azul); }
+.plano .parte th { font: 800 20px/1.2 Archivo; color: var(--tinta); padding: 30px 0 10px; }
+
+.prova { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 56px; align-items: center; }
+.prova video { width: 100%; aspect-ratio: 9 / 16; border-radius: 10px; background: #000; }
+.prova p, .prova li { font-size: 18px; line-height: 1.55; max-width: 56ch; }
+.prova p { margin: 18px 0 14px; }
+.prova ul { padding-left: 20px; list-style: disc; }
+.prova li { margin: 8px 0; }
+
+.kit dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 48px; margin: 32px 0 44px; }
+.kit dt { font: 800 24px/1.2 Shantell; color: var(--azul); margin-bottom: 6px; }
+.kit dd { margin: 0; font-size: 17px; line-height: 1.5; max-width: 38ch; }
+.kit .aviso { max-width: 72ch; line-height: 1.6; color: var(--tinta-2); border-top: 1px solid var(--risco); padding-top: 24px; }
+
+@media (max-width: 960px) {
+  .abertura { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .palco { max-width: 420px; width: 100%; margin: 0 auto; }
+}
+@media (max-width: 640px) {
+  .capa { padding: 28px 20px 72px; }
+  .plano, .prova, .kit { margin-top: 76px; }
+  .prova, .kit dl { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .prova video { max-width: 280px; }
+  .plano thead { display: none; }
+  .plano tr { display: grid; grid-template-columns: 40px 1fr; border-top: 1px solid var(--risco); padding: 11px 0; }
+  .plano tr.parte { display: block; border: 0; padding: 0; }
+  .plano td { border: 0; padding: 0; }
+  .plano td:last-child { grid-column: 2; width: auto; font-size: 16px; }
+  .vp-doc table { display: block; overflow-x: auto; }
+  .vp-doc th, .vp-doc td { min-width: 130px; }
+  .vp-doc div.language-text { margin-left: 0; margin-right: 0; }
+  .furos { margin-bottom: 26px; gap: 34px; }
+  .VPDoc .furos { justify-content: flex-start; gap: 22px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Amostra de som dentro da aula: o tocador embaixo do nome da voz. */
+.vp-doc audio { display: block; width: 100%; max-width: 420px; height: 40px; margin: 8px 0 2px; }
+/* No GitHub não há tocador, e fica o link. Aqui ele sobra. */
+.vp-doc audio + a { display: none; }

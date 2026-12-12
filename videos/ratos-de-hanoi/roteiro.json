@@ -1,0 +1,31 @@
+{
+  "titulo": "A cidade que pagou por rabo de rato",
+  "mensagem": "Quem paga pela medida recebe a medida, e não o que queria medir.",
+  "idioma": "pt-br",
+  "voz": { "motor": "gravada", "velocidade": 1.07, "origem": "ElevenLabs, modelo eleven_v4, voz Gabriel da biblioteca" },
+  "conferencia": { "modelo": "turbo" },
+  "trilha": {
+    "volume": -14,
+    "musica": { "arquivo": "audio/gymnopedie-1.mp3", "abaixo": -16 },
+    "efeitos": [
+      { "som": "../../kit/sons/moeda.mp3", "quando": { "fala": "f04", "palavra": "dez" }, "pico": -15 },
+      { "som": "../../kit/sons/moedas.mp3", "quando": { "fala": "f05", "palavra": "prêmio", "mais": -0.1 }, "pico": -16 },
+      { "som": "../../kit/sons/baque.mp3", "quando": { "fala": "f06", "palavra": "só" }, "pico": -14 },
+      { "som": "../../kit/sons/baque.mp3", "quando": { "fala": "f07", "palavra": "Sem" }, "pico": -13 },
+      { "som": "../../kit/sons/baque.mp3", "quando": { "fala": "f09", "palavra": "criação", "mais": -0.1 }, "pico": -14 }
+    ]
+  },
+  "falas": [
+    { "id": "f01", "texto": "Em 1902, Hanói contou 640 mil ratos mortos. Num mês só.", "fala": "Em mil+novecentos+e+dois, Hanói contou seiscentos+e+quarenta mil ratos mortos. Num mês só." },
+    { "id": "f02", "texto": "E parte deles nem era da cidade." },
+    { "id": "f03", "texto": "Hanói era uma colônia francesa, e a peste vinha na pulga do rato." },
+    { "id": "f04", "texto": "Então a prefeitura prometeu dez centavos por rato morto." },
+    { "id": "f05", "texto": "Veio rato de todo lado. Inclusive de fora, trazido só pelo prêmio." },
+    { "id": "f06", "texto": "Segundo o historiador Michael Vann, a certa altura passou a valer só o rabo, pra ninguém empilhar bicho morto na prefeitura." },
+    { "id": "f07", "texto": "E aí apareceram, perto da cidade, ratos vivos. Sem rabo." },
+    { "id": "f08", "texto": "A conta é simples. Rato morto paga uma vez. Rato solto faz filhote, e filhote tem rabo." },
+    { "id": "f09", "texto": "E um inspetor achou até uma criação de ratos, num vilarejo vizinho." },
+    { "id": "f10", "texto": "A cidade queria menos rato. Mas pagava por rabo." },
+    { "id": "f11", "texto": "No seu trabalho, qual é o rabo de rato que você entrega?" }
+  ]
+}

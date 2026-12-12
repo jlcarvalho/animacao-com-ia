@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+.env
+__pycache__/
+
+# O que a máquina gera de novo
+saida/
+videos/*/audio/falas/
+videos/*/audio/*.wav
+.vitepress/cache/
+.vitepress/dist/
+
+# Modelos de voz e de escuta ficam fora do repositório, em ~/.cache

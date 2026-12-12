@@ -1,0 +1,809 @@
+{
+ "idioma": "en-us",
+ "duracao": 46.412,
+ "falas": [
+  {
+   "id": "f01",
+   "texto": "In 1902, Hanoi counted 640,000 dead rats. In a single month.",
+   "inicio": 0.15,
+   "fim": 5.335,
+   "palavras": [
+    {
+     "texto": "In",
+     "inicio": 0.224,
+     "fim": 0.299
+    },
+    {
+     "texto": "1902,",
+     "inicio": 0.349,
+     "fim": 1.324
+    },
+    {
+     "texto": "Hanoi",
+     "inicio": 1.374,
+     "fim": 1.674
+    },
+    {
+     "texto": "counted",
+     "inicio": 1.724,
+     "fim": 2.099
+    },
+    {
+     "texto": "640,000",
+     "inicio": 2.199,
+     "fim": 3.449
+    },
+    {
+     "texto": "dead",
+     "inicio": 3.499,
+     "fim": 3.674
+    },
+    {
+     "texto": "rats.",
+     "inicio": 3.724,
+     "fim": 4.499
+    },
+    {
+     "texto": "In",
+     "inicio": 4.574,
+     "fim": 4.649
+    },
+    {
+     "texto": "a",
+     "inicio": 4.674,
+     "fim": 4.724
+    },
+    {
+     "texto": "single",
+     "inicio": 4.799,
+     "fim": 5.074
+    },
+    {
+     "texto": "month.",
+     "inicio": 5.124,
+     "fim": 5.335
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "texto": "And some of them weren't even from the city.",
+   "inicio": 5.495,
+   "fim": 7.671,
+   "palavras": [
+    {
+     "texto": "And",
+     "inicio": 5.572,
+     "fim": 5.672
+    },
+    {
+     "texto": "some",
+     "inicio": 5.747,
+     "fim": 5.872
+    },
+    {
+     "texto": "of",
+     "inicio": 5.897,
+     "fim": 5.947
+    },
+    {
+     "texto": "them",
+     "inicio": 5.997,
+     "fim": 6.347
+    },
+    {
+     "texto": "weren't",
+     "inicio": 6.447,
+     "fim": 6.647
+    },
+    {
+     "texto": "even",
+     "inicio": 6.722,
+     "fim": 6.997
+    },
+    {
+     "texto": "from",
+     "inicio": 7.047,
+     "fim": 7.197
+    },
+    {
+     "texto": "the",
+     "inicio": 7.197,
+     "fim": 7.272
+    },
+    {
+     "texto": "city.",
+     "inicio": 7.347,
+     "fim": 7.671
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "texto": "Hanoi was a French colony, and the plague traveled on rat fleas.",
+   "inicio": 7.831,
+   "fim": 11.493,
+   "palavras": [
+    {
+     "texto": "Hanoi",
+     "inicio": 7.891,
+     "fim": 8.291
+    },
+    {
+     "texto": "was",
+     "inicio": 8.341,
+     "fim": 8.446
+    },
+    {
+     "texto": "a",
+     "inicio": 8.446,
+     "fim": 8.516
+    },
+    {
+     "texto": "French",
+     "inicio": 8.566,
+     "fim": 8.816
+    },
+    {
+     "texto": "colony,",
+     "inicio": 8.866,
+     "fim": 9.591
+    },
+    {
+     "texto": "and",
+     "inicio": 9.641,
+     "fim": 9.716
+    },
+    {
+     "texto": "the",
+     "inicio": 9.741,
+     "fim": 9.791
+    },
+    {
+     "texto": "plague",
+     "inicio": 9.841,
+     "fim": 10.141
+    },
+    {
+     "texto": "traveled",
+     "inicio": 10.191,
+     "fim": 10.566
+    },
+    {
+     "texto": "on",
+     "inicio": 10.591,
+     "fim": 10.716
+    },
+    {
+     "texto": "rat",
+     "inicio": 10.766,
+     "fim": 10.991
+    },
+    {
+     "texto": "fleas.",
+     "inicio": 11.041,
+     "fim": 11.493
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "texto": "So the city promised ten cents for every dead rat.",
+   "inicio": 11.653,
+   "fim": 14.214,
+   "palavras": [
+    {
+     "texto": "So",
+     "inicio": 11.723,
+     "fim": 11.823
+    },
+    {
+     "texto": "the",
+     "inicio": 11.848,
+     "fim": 11.898
+    },
+    {
+     "texto": "city",
+     "inicio": 11.948,
+     "fim": 12.123
+    },
+    {
+     "texto": "promised",
+     "inicio": 12.173,
+     "fim": 12.548
+    },
+    {
+     "texto": "ten",
+     "inicio": 12.623,
+     "fim": 12.823
+    },
+    {
+     "texto": "cents",
+     "inicio": 12.898,
+     "fim": 13.248
+    },
+    {
+     "texto": "for",
+     "inicio": 13.298,
+     "fim": 13.398
+    },
+    {
+     "texto": "every",
+     "inicio": 13.448,
+     "fim": 13.698
+    },
+    {
+     "texto": "dead",
+     "inicio": 13.748,
+     "fim": 13.948
+    },
+    {
+     "texto": "rat.",
+     "inicio": 13.998,
+     "fim": 14.214
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "texto": "Rats came in from everywhere. Even from out of town, brought in just for the bounty.",
+   "inicio": 14.374,
+   "fim": 18.882,
+   "palavras": [
+    {
+     "texto": "Rats",
+     "inicio": 14.464,
+     "fim": 14.764
+    },
+    {
+     "texto": "came",
+     "inicio": 14.814,
+     "fim": 14.989
+    },
+    {
+     "texto": "in",
+     "inicio": 15.039,
+     "fim": 15.139
+    },
+    {
+     "texto": "from",
+     "inicio": 15.189,
+     "fim": 15.289
+    },
+    {
+     "texto": "everywhere.",
+     "inicio": 15.339,
+     "fim": 16.239
+    },
+    {
+     "texto": "Even",
+     "inicio": 16.314,
+     "fim": 16.589
+    },
+    {
+     "texto": "from",
+     "inicio": 16.639,
+     "fim": 16.739
+    },
+    {
+     "texto": "out",
+     "inicio": 16.764,
+     "fim": 16.854
+    },
+    {
+     "texto": "of",
+     "inicio": 16.854,
+     "fim": 16.914
+    },
+    {
+     "texto": "town,",
+     "inicio": 16.964,
+     "fim": 17.489
+    },
+    {
+     "texto": "brought",
+     "inicio": 17.539,
+     "fim": 17.739
+    },
+    {
+     "texto": "in",
+     "inicio": 17.789,
+     "fim": 17.889
+    },
+    {
+     "texto": "just",
+     "inicio": 17.939,
+     "fim": 18.164
+    },
+    {
+     "texto": "for",
+     "inicio": 18.214,
+     "fim": 18.304
+    },
+    {
+     "texto": "the",
+     "inicio": 18.304,
+     "fim": 18.364
+    },
+    {
+     "texto": "bounty.",
+     "inicio": 18.414,
+     "fim": 18.882
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "texto": "According to historian Michael Vann, at some point only the tail counted, so nobody had to pile up dead animals at city hall.",
+   "inicio": 19.042,
+   "fim": 26.618,
+   "palavras": [
+    {
+     "texto": "According",
+     "inicio": 19.112,
+     "fim": 19.487
+    },
+    {
+     "texto": "to",
+     "inicio": 19.537,
+     "fim": 19.587
+    },
+    {
+     "texto": "historian",
+     "inicio": 19.637,
+     "fim": 20.162
+    },
+    {
+     "texto": "Michael",
+     "inicio": 20.212,
+     "fim": 20.512
+    },
+    {
+     "texto": "Vann,",
+     "inicio": 20.562,
+     "fim": 21.237
+    },
+    {
+     "texto": "at",
+     "inicio": 21.312,
+     "fim": 21.387
+    },
+    {
+     "texto": "some",
+     "inicio": 21.437,
+     "fim": 21.612
+    },
+    {
+     "texto": "point",
+     "inicio": 21.662,
+     "fim": 22.037
+    },
+    {
+     "texto": "only",
+     "inicio": 22.112,
+     "fim": 22.412
+    },
+    {
+     "texto": "the",
+     "inicio": 22.462,
+     "fim": 22.512
+    },
+    {
+     "texto": "tail",
+     "inicio": 22.562,
+     "fim": 22.837
+    },
+    {
+     "texto": "counted,",
+     "inicio": 22.912,
+     "fim": 23.762
+    },
+    {
+     "texto": "so",
+     "inicio": 23.812,
+     "fim": 23.912
+    },
+    {
+     "texto": "nobody",
+     "inicio": 23.987,
+     "fim": 24.362
+    },
+    {
+     "texto": "had",
+     "inicio": 24.412,
+     "fim": 24.547
+    },
+    {
+     "texto": "to",
+     "inicio": 24.547,
+     "fim": 24.637
+    },
+    {
+     "texto": "pile",
+     "inicio": 24.712,
+     "fim": 25.062
+    },
+    {
+     "texto": "up",
+     "inicio": 25.087,
+     "fim": 25.212
+    },
+    {
+     "texto": "dead",
+     "inicio": 25.287,
+     "fim": 25.487
+    },
+    {
+     "texto": "animals",
+     "inicio": 25.537,
+     "fim": 25.962
+    },
+    {
+     "texto": "at",
+     "inicio": 26.012,
+     "fim": 26.062
+    },
+    {
+     "texto": "city",
+     "inicio": 26.112,
+     "fim": 26.287
+    },
+    {
+     "texto": "hall.",
+     "inicio": 26.337,
+     "fim": 26.618
+    }
+   ]
+  },
+  {
+   "id": "f07",
+   "texto": "Then, just outside the city, live rats showed up. With no tails.",
+   "inicio": 26.778,
+   "fim": 30.588,
+   "palavras": [
+    {
+     "texto": "Then,",
+     "inicio": 26.842,
+     "fim": 27.042
+    },
+    {
+     "texto": "just",
+     "inicio": 27.092,
+     "fim": 27.292
+    },
+    {
+     "texto": "outside",
+     "inicio": 27.342,
+     "fim": 27.692
+    },
+    {
+     "texto": "the",
+     "inicio": 27.717,
+     "fim": 27.767
+    },
+    {
+     "texto": "city,",
+     "inicio": 27.817,
+     "fim": 28.192
+    },
+    {
+     "texto": "live",
+     "inicio": 28.297,
+     "fim": 28.597
+    },
+    {
+     "texto": "rats",
+     "inicio": 28.647,
+     "fim": 28.897
+    },
+    {
+     "texto": "showed",
+     "inicio": 28.947,
+     "fim": 29.147
+    },
+    {
+     "texto": "up.",
+     "inicio": 29.172,
+     "fim": 29.672
+    },
+    {
+     "texto": "With",
+     "inicio": 29.722,
+     "fim": 29.847
+    },
+    {
+     "texto": "no",
+     "inicio": 29.897,
+     "fim": 30.072
+    },
+    {
+     "texto": "tails.",
+     "inicio": 30.122,
+     "fim": 30.588
+    }
+   ]
+  },
+  {
+   "id": "f08",
+   "texto": "Do the math. A dead rat pays once. A rat you set free has babies, and babies have tails.",
+   "inicio": 30.748,
+   "fim": 36.373,
+   "palavras": [
+    {
+     "texto": "Do",
+     "inicio": 30.807,
+     "fim": 30.907
+    },
+    {
+     "texto": "the",
+     "inicio": 30.932,
+     "fim": 30.982
+    },
+    {
+     "texto": "math.",
+     "inicio": 31.032,
+     "fim": 31.532
+    },
+    {
+     "texto": "A",
+     "inicio": 31.637,
+     "fim": 31.687
+    },
+    {
+     "texto": "dead",
+     "inicio": 31.762,
+     "fim": 31.987
+    },
+    {
+     "texto": "rat",
+     "inicio": 32.037,
+     "fim": 32.262
+    },
+    {
+     "texto": "pays",
+     "inicio": 32.312,
+     "fim": 32.587
+    },
+    {
+     "texto": "once.",
+     "inicio": 32.637,
+     "fim": 33.387
+    },
+    {
+     "texto": "A",
+     "inicio": 33.462,
+     "fim": 33.512
+    },
+    {
+     "texto": "rat",
+     "inicio": 33.562,
+     "fim": 33.762
+    },
+    {
+     "texto": "you",
+     "inicio": 33.787,
+     "fim": 33.862
+    },
+    {
+     "texto": "set",
+     "inicio": 33.912,
+     "fim": 34.112
+    },
+    {
+     "texto": "free",
+     "inicio": 34.162,
+     "fim": 34.337
+    },
+    {
+     "texto": "has",
+     "inicio": 34.362,
+     "fim": 34.487
+    },
+    {
+     "texto": "babies,",
+     "inicio": 34.537,
+     "fim": 35.012
+    },
+    {
+     "texto": "and",
+     "inicio": 35.152,
+     "fim": 35.227
+    },
+    {
+     "texto": "babies",
+     "inicio": 35.277,
+     "fim": 35.652
+    },
+    {
+     "texto": "have",
+     "inicio": 35.702,
+     "fim": 35.852
+    },
+    {
+     "texto": "tails.",
+     "inicio": 35.902,
+     "fim": 36.373
+    }
+   ]
+  },
+  {
+   "id": "f09",
+   "texto": "One inspector even found a rat farm, in a village nearby.",
+   "inicio": 36.533,
+   "fim": 40.016,
+   "palavras": [
+    {
+     "texto": "One",
+     "inicio": 36.597,
+     "fim": 36.772
+    },
+    {
+     "texto": "inspector",
+     "inicio": 36.822,
+     "fim": 37.347
+    },
+    {
+     "texto": "even",
+     "inicio": 37.422,
+     "fim": 37.697
+    },
+    {
+     "texto": "found",
+     "inicio": 37.747,
+     "fim": 37.922
+    },
+    {
+     "texto": "a",
+     "inicio": 37.947,
+     "fim": 37.972
+    },
+    {
+     "texto": "rat",
+     "inicio": 38.022,
+     "fim": 38.247
+    },
+    {
+     "texto": "farm,",
+     "inicio": 38.297,
+     "fim": 38.922
+    },
+    {
+     "texto": "in",
+     "inicio": 38.972,
+     "fim": 39.022
+    },
+    {
+     "texto": "a",
+     "inicio": 39.047,
+     "fim": 39.072
+    },
+    {
+     "texto": "village",
+     "inicio": 39.122,
+     "fim": 39.447
+    },
+    {
+     "texto": "nearby.",
+     "inicio": 39.497,
+     "fim": 40.016
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "texto": "The city wanted fewer rats. But it paid for tails.",
+   "inicio": 40.176,
+   "fim": 43.07,
+   "palavras": [
+    {
+     "texto": "The",
+     "inicio": 40.236,
+     "fim": 40.311
+    },
+    {
+     "texto": "city",
+     "inicio": 40.386,
+     "fim": 40.586
+    },
+    {
+     "texto": "wanted",
+     "inicio": 40.636,
+     "fim": 40.936
+    },
+    {
+     "texto": "fewer",
+     "inicio": 41.011,
+     "fim": 41.236
+    },
+    {
+     "texto": "rats.",
+     "inicio": 41.286,
+     "fim": 41.861
+    },
+    {
+     "texto": "But",
+     "inicio": 41.921,
+     "fim": 42.021
+    },
+    {
+     "texto": "it",
+     "inicio": 42.046,
+     "fim": 42.096
+    },
+    {
+     "texto": "paid",
+     "inicio": 42.146,
+     "fim": 42.396
+    },
+    {
+     "texto": "for",
+     "inicio": 42.446,
+     "fim": 42.546
+    },
+    {
+     "texto": "tails.",
+     "inicio": 42.596,
+     "fim": 43.07
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "texto": "At your job, what's the rat tail you turn in?",
+   "inicio": 43.23,
+   "fim": 45.512,
+   "palavras": [
+    {
+     "texto": "At",
+     "inicio": 43.307,
+     "fim": 43.382
+    },
+    {
+     "texto": "your",
+     "inicio": 43.407,
+     "fim": 43.482
+    },
+    {
+     "texto": "job,",
+     "inicio": 43.532,
+     "fim": 44.057
+    },
+    {
+     "texto": "what's",
+     "inicio": 44.107,
+     "fim": 44.282
+    },
+    {
+     "texto": "the",
+     "inicio": 44.307,
+     "fim": 44.357
+    },
+    {
+     "texto": "rat",
+     "inicio": 44.407,
+     "fim": 44.607
+    },
+    {
+     "texto": "tail",
+     "inicio": 44.657,
+     "fim": 44.882
+    },
+    {
+     "texto": "you",
+     "inicio": 44.932,
+     "fim": 45.007
+    },
+    {
+     "texto": "turn",
+     "inicio": 45.057,
+     "fim": 45.282
+    },
+    {
+     "texto": "in?",
+     "inicio": 45.307,
+     "fim": 45.512
+    }
+   ]
+  }
+ ]
+}

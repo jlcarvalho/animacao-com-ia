@@ -1,0 +1,16 @@
+{
+  "titulo": "Troque pelo título",
+  "mensagem": "O que a pessoa leva, em uma frase.",
+  "idioma": "pt-br",
+  "voz": { "motor": "kokoro", "nome": "pf_dora", "velocidade": 1.05 },
+  "conferencia": { "modelo": "small", "aceitos": [] },
+  "trilha": { "volume": -14, "efeitos": [] },
+  "pausa": 0.22,
+  "falas": [
+    { "id": "c1-01", "texto": "Todo vídeo longo tem uma pergunta que só se responde no fim." },
+    { "id": "c1-02", "texto": "Diga qual é a sua logo aqui.", "pausa": 0.6 },
+    { "id": "c2-01", "texto": "Este é o segundo capítulo, e ele precisa de uma virada perto do começo." },
+    { "id": "c2-02", "texto": "Se a virada demora, muita gente já foi embora.", "pausa": 0.6 },
+    { "id": "c3-01", "texto": "E aqui você responde à pergunta que fez no começo." }
+  ]
+}

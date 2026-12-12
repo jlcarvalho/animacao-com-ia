@@ -1,0 +1,13 @@
+{
+  "titulo": "Troque pelo título",
+  "mensagem": "O que a pessoa leva, em uma frase.",
+  "idioma": "pt-br",
+  "voz": { "motor": "kokoro", "nome": "pf_dora", "velocidade": 1.08 },
+  "conferencia": { "modelo": "small", "aceitos": [] },
+  "trilha": { "volume": -14, "efeitos": [] },
+  "falas": [
+    { "id": "f01", "texto": "Esta é a primeira fala, e ela precisa segurar a pessoa." },
+    { "id": "f02", "texto": "A segunda fala só faz sentido por causa da primeira." },
+    { "id": "f03", "texto": "A última fala devolve alguma coisa pra quem ficou." }
+  ]
+}

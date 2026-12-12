@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width" />
+<title>Prévia</title>
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="/kit/fontes/fontes.css" />
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100vh; display: grid; grid-template-rows: 1fr auto; background: #20262C; color: #EAF0F4; font: 16px/1.4 Atkinson, system-ui; }
+  #mesa { display: grid; place-items: center; overflow: hidden; padding: 16px; }
+  #moldura { position: relative; box-shadow: 0 10px 50px #0008; }
+  iframe { border: 0; transform-origin: 0 0; display: block; background: #fff; }
+  #seguro { position: absolute; inset: 0; pointer-events: none; display: none; }
+  #seguro i { position: absolute; border: 2px dashed #D6402B; left: 11.1%; right: 17.8%; top: 15%; bottom: 35%; }
+  #barra { display: flex; gap: 14px; align-items: center; padding: 12px 18px 16px; background: #16181D; flex-wrap: wrap; }
+  button { font: inherit; color: inherit; background: #343C44; border: 0; border-radius: 8px; padding: 8px 14px; cursor: pointer; }
+  button[aria-pressed=true] { background: #8CC3E8; color: #16181D; }
+  button:focus-visible, input:focus-visible { outline: 3px solid #8CC3E8; outline-offset: 2px; }
+  input[type=range] { flex: 1 1 300px; accent-color: #8CC3E8; }
+  output { font-family: 'Atkinson Mono', monospace; min-width: 17ch; }
+  #erro { color: #FFB4A6; white-space: pre-wrap; margin: 0; flex-basis: 100%; }
+</style>
+<div id="mesa"><div id="moldura"><iframe id="f" title="cena"></iframe><div id="seguro"><i></i></div></div></div>
+<div id="barra">
+  <button id="toca">Tocar</button>
+  <input id="t" type="range" min="0" step="0.001" value="0" aria-label="tempo" />
+  <output id="o">0,00 s</output>
+  <button id="area" aria-pressed="false" title="O que os botões das redes cobrem">Área segura</button>
+  <p id="erro" hidden></p>
+</div>
+<script type="module">
+  const q = new URLSearchParams(location.search), $ = (i) => document.getElementById(i);
+  const f = $('f'), som = q.get('som') ? new Audio(q.get('som')) : null;
+  const guarda = 'previa:' + q.get('cena');
+  f.src = '/kit/palco.html?' + q;
+  const w = () => f.contentWindow;
+  const falhou = (e) => { $('erro').hidden = false; $('erro').textContent = e; };
+  f.onload = () => w().addEventListener('unhandledrejection', (e) => falhou(String(e.reason?.stack ?? e.reason)));
+  // Salvou a cena, a prévia recarrega no mesmo segundo. Vale também para a cena que não abriu.
+  new EventSource('/_mudou').onmessage = () => location.reload();
+  while (!w()?.pronto) {
+    if (w()?.falhou) { falhou('A cena não abriu. Conserte e salve: a prévia recarrega sozinha.\n' + w().falhou); throw new Error(w().falhou); }
+    await new Promise((r) => setTimeout(r, 80));
+  }
+  const { w: lw, h: lh, duracao, fps } = w().ficha;
+  f.width = lw; f.height = lh; $('t').max = duracao;
+  const ajusta = () => {
+    const e = Math.min((innerWidth - 32) / lw, ($('mesa').clientHeight - 32) / lh);
+    f.style.transform = `scale(${e})`;
+    Object.assign($('moldura').style, { width: lw * e + 'px', height: lh * e + 'px', overflow: 'hidden' });
+  };
+  addEventListener('resize', ajusta); ajusta();
+  let t = Math.min(Number(sessionStorage.getItem(guarda) ?? 0), duracao), tocando = false, de = 0, base = 0;
+  const mostra = async () => {
+    const x = Math.min(Math.floor(t * fps + 1e-4) / fps, duracao);
+    try { await w().quadro(x); } catch (e) { falhou(e.stack); }
+    $('t').value = t; $('o').textContent = `${x.toFixed(2).replace('.', ',')} s · quadro ${Math.round(x * fps)}`;
+    sessionStorage.setItem(guarda, t);
+  };
+  const passo = async () => {
+    if (!tocando) return;
+    t = som && !som.ended ? som.currentTime : base + (performance.now() - de) / 1000;
+    if (t >= duracao) { t = 0; para(); }
+    await mostra(); requestAnimationFrame(passo);
+  };
+  const para = () => { tocando = false; som?.pause(); $('toca').textContent = 'Tocar'; };
+  const toca = async () => { tocando = true; base = t; de = performance.now(); $('toca').textContent = 'Parar'; if (som) { som.currentTime = t; await som.play(); } passo(); };
+  $('toca').onclick = () => (tocando ? para() : toca());
+  $('t').oninput = () => { para(); t = Number($('t').value); mostra(); };
+  $('area').onclick = () => { const v = $('area').getAttribute('aria-pressed') !== 'true'; $('area').setAttribute('aria-pressed', v); $('seguro').style.display = v ? 'block' : 'none'; };
+  addEventListener('keydown', (e) => {
+    // As teclas valem também logo depois de arrastar a barra. No botão, o espaço é do botão.
+    if (e.key === ' ' && e.target.tagName !== 'BUTTON') { e.preventDefault(); $('toca').click(); }
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); para(); t = Math.max(0, Math.min(duracao, t + (e.key === 'ArrowRight' ? 1 : -1) * (e.shiftKey ? 1 : 1 / fps))); mostra(); }
+  });
+  await mostra();
+</script>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8" />
+<title>palco</title>
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="/kit/fontes/fontes.css" />
+<style>
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #palco { position: relative; overflow: hidden; background: #fff; }
+</style>
+<script type="importmap">
+  { "imports": { "three": "/node_modules/three/build/three.module.js", "kit/": "/kit/" } }
+</script>
+<div id="palco"></div>
+<script>
+  // Quem abre o palco (a prévia, o render) pergunta aqui por que a cena não abriu.
+  const anota = (e) => { window.falhou ??= String(e?.stack ?? e?.message ?? e); };
+  addEventListener('error', (e) => anota(e.error ?? e.message));
+  addEventListener('unhandledrejection', (e) => anota(e.reason));
+</script>
+<script type="module">
+  // O palco carrega uma cena e oferece uma função só: window.quadro(t).
+  import { narracao } from '/kit/palco.js';
+  const q = new URLSearchParams(location.search);
+  const cena = await import(q.get('cena'));
+  const w = cena.largura ?? 1080, h = cena.altura ?? 1920;
+  const raiz = document.getElementById('palco');
+  raiz.style.width = w + 'px';
+  raiz.style.height = h + 'px';
+
+  const tempos = q.get('tempos') ? await (await fetch(q.get('tempos'))).json() : null;
+  await Promise.all([...document.fonts].map((f) => f.load().catch(() => {})));
+  await document.fonts.ready;
+
+  const ctx = { w, h, raiz, voz: narracao(tempos) };
+  await cena.montar(raiz, ctx);
+  window.ficha = { w, h, fps: cena.fps ?? 30, duracao: cena.duracao ?? ctx.voz.duracao };
+  window.quadro = (t) => cena.quadro(t, ctx);
+  await window.quadro(Number(q.get('t') ?? 0));
+  window.pronto = true;
+</script>
+</html>

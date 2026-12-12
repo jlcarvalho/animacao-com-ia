@@ -1,0 +1,10 @@
+/* Fontes abertas, com cópia local: o render não pode depender da internet. Licenças em LICENCAS.md. */
+@font-face { font-family: 'Archivo'; src: url('archivo.woff2') format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; }
+@font-face { font-family: 'Atkinson'; src: url('atkinson.woff2') format('woff2'); font-weight: 200 800; }
+@font-face { font-family: 'Atkinson Mono'; src: url('atkinson-mono.woff2') format('woff2'); font-weight: 200 800; }
+@font-face { font-family: 'Shantell'; src: url('shantell.woff2') format('woff2'); font-weight: 300 800; }
+@font-face { font-family: 'Oswald'; src: url('oswald.woff2') format('woff2'); font-weight: 200 700; }
+@font-face { font-family: 'Playfair'; src: url('playfair.woff2') format('woff2'); font-weight: 400 900; }
+@font-face { font-family: 'Anton'; src: url('anton.woff2') format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Pixelify'; src: url('pixelify.woff2') format('woff2'); font-weight: 700; }
+@font-face { font-family: 'Maquina'; src: url('special-elite.woff2') format('woff2'); font-weight: 400; }

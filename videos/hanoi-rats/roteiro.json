@@ -1,0 +1,33 @@
+{
+  "titulo": "The city that paid for rat tails",
+  "mensagem": "Pay for the metric and you get the metric, not the thing you wanted to measure.",
+  "idioma": "en-us",
+  "voz": { "motor": "kokoro", "nome": "af_heart", "velocidade": 1.05 },
+  "conferencia": { "modelo": "turbo", "aceitos": [
+      { "esperado": "ten", "ouvido": "10", "por_que": "o mesmo número, escrito em algarismo" }
+    ] },
+  "trilha": {
+    "volume": -14,
+    "musica": { "arquivo": "../ratos-de-hanoi/audio/gymnopedie-1.mp3", "abaixo": -16 },
+    "efeitos": [
+      { "som": "../../kit/sons/moeda.mp3", "quando": { "fala": "f04", "palavra": "ten" }, "pico": -15 },
+      { "som": "../../kit/sons/moedas.mp3", "quando": { "fala": "f05", "palavra": "bounty", "mais": -0.1 }, "pico": -16 },
+      { "som": "../../kit/sons/baque.mp3", "quando": { "fala": "f06", "palavra": "only" }, "pico": -14 },
+      { "som": "../../kit/sons/baque.mp3", "quando": { "fala": "f07", "palavra": "With" }, "pico": -13 },
+      { "som": "../../kit/sons/baque.mp3", "quando": { "fala": "f09", "palavra": "farm", "mais": -0.1 }, "pico": -14 }
+    ]
+  },
+  "falas": [
+    { "id": "f01", "texto": "In 1902, Hanoi counted 640,000 dead rats. In a single month.", "fala": "In nineteen+oh+two, Hanoi counted six+hundred+forty+thousand dead rats. In a single month." },
+    { "id": "f02", "texto": "And some of them weren't even from the city." },
+    { "id": "f03", "texto": "Hanoi was a French colony, and the plague traveled on rat fleas." },
+    { "id": "f04", "texto": "So the city promised ten cents for every dead rat." },
+    { "id": "f05", "texto": "Rats came in from everywhere. Even from out of town, brought in just for the bounty." },
+    { "id": "f06", "texto": "According to historian Michael Vann, at some point only the tail counted, so nobody had to pile up dead animals at city hall." },
+    { "id": "f07", "texto": "Then, just outside the city, live rats showed up. With no tails." },
+    { "id": "f08", "texto": "Do the math. A dead rat pays once. A rat you set free has babies, and babies have tails." },
+    { "id": "f09", "texto": "One inspector even found a rat farm, in a village nearby." },
+    { "id": "f10", "texto": "The city wanted fewer rats. But it paid for tails." },
+    { "id": "f11", "texto": "At your job, what's the rat tail you turn in?" }
+  ]
+}

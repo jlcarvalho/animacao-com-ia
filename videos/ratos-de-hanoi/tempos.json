@@ -1,0 +1,759 @@
+{
+ "idioma": "pt-br",
+ "duracao": 48.526,
+ "falas": [
+  {
+   "id": "f01",
+   "texto": "Em 1902, Hanói contou 640 mil ratos mortos. Num mês só.",
+   "inicio": 0.15,
+   "fim": 6.351,
+   "palavras": [
+    {
+     "texto": "Em",
+     "inicio": 0.15,
+     "fim": 0.317
+    },
+    {
+     "texto": "1902,",
+     "inicio": 0.317,
+     "fim": 1.457
+    },
+    {
+     "texto": "Hanói",
+     "inicio": 1.794,
+     "fim": 2.186
+    },
+    {
+     "texto": "contou",
+     "inicio": 2.186,
+     "fim": 2.523
+    },
+    {
+     "texto": "640",
+     "inicio": 2.523,
+     "fim": 3.756
+    },
+    {
+     "texto": "mil",
+     "inicio": 3.756,
+     "fim": 4.111
+    },
+    {
+     "texto": "ratos",
+     "inicio": 4.111,
+     "fim": 4.579
+    },
+    {
+     "texto": "mortos.",
+     "inicio": 4.579,
+     "fim": 5.102
+    },
+    {
+     "texto": "Num",
+     "inicio": 5.326,
+     "fim": 5.607
+    },
+    {
+     "texto": "mês",
+     "inicio": 5.607,
+     "fim": 5.906
+    },
+    {
+     "texto": "só.",
+     "inicio": 5.906,
+     "fim": 6.223
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "texto": "E parte deles nem era da cidade.",
+   "inicio": 6.511,
+   "fim": 8.499,
+   "palavras": [
+    {
+     "texto": "E",
+     "inicio": 6.511,
+     "fim": 6.624
+    },
+    {
+     "texto": "parte",
+     "inicio": 6.624,
+     "fim": 6.904
+    },
+    {
+     "texto": "deles",
+     "inicio": 6.904,
+     "fim": 7.278
+    },
+    {
+     "texto": "nem",
+     "inicio": 7.278,
+     "fim": 7.559
+    },
+    {
+     "texto": "era",
+     "inicio": 7.559,
+     "fim": 7.82
+    },
+    {
+     "texto": "da",
+     "inicio": 7.82,
+     "fim": 7.932
+    },
+    {
+     "texto": "cidade.",
+     "inicio": 7.932,
+     "fim": 8.175
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "texto": "Hanói era uma colônia francesa, e a peste vinha na pulga do rato.",
+   "inicio": 8.659,
+   "fim": 12.44,
+   "palavras": [
+    {
+     "texto": "Hanói",
+     "inicio": 8.659,
+     "fim": 9.137
+    },
+    {
+     "texto": "era",
+     "inicio": 9.137,
+     "fim": 9.231
+    },
+    {
+     "texto": "uma",
+     "inicio": 9.231,
+     "fim": 9.343
+    },
+    {
+     "texto": "colônia",
+     "inicio": 9.343,
+     "fim": 9.698
+    },
+    {
+     "texto": "francesa,",
+     "inicio": 9.698,
+     "fim": 10.389
+    },
+    {
+     "texto": "e",
+     "inicio": 10.502,
+     "fim": 10.707
+    },
+    {
+     "texto": "a",
+     "inicio": 10.707,
+     "fim": 10.782
+    },
+    {
+     "texto": "peste",
+     "inicio": 10.782,
+     "fim": 11.137
+    },
+    {
+     "texto": "vinha",
+     "inicio": 11.137,
+     "fim": 11.418
+    },
+    {
+     "texto": "na",
+     "inicio": 11.418,
+     "fim": 11.511
+    },
+    {
+     "texto": "pulga",
+     "inicio": 11.511,
+     "fim": 11.941
+    },
+    {
+     "texto": "do",
+     "inicio": 11.941,
+     "fim": 12.034
+    },
+    {
+     "texto": "rato.",
+     "inicio": 12.034,
+     "fim": 12.389
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "texto": "Então a prefeitura prometeu dez centavos por rato morto.",
+   "inicio": 12.6,
+   "fim": 15.867,
+   "palavras": [
+    {
+     "texto": "Então",
+     "inicio": 12.6,
+     "fim": 12.859
+    },
+    {
+     "texto": "a",
+     "inicio": 12.859,
+     "fim": 12.989
+    },
+    {
+     "texto": "prefeitura",
+     "inicio": 12.989,
+     "fim": 13.475
+    },
+    {
+     "texto": "prometeu",
+     "inicio": 13.475,
+     "fim": 13.905
+    },
+    {
+     "texto": "dez",
+     "inicio": 13.905,
+     "fim": 14.26
+    },
+    {
+     "texto": "centavos",
+     "inicio": 14.26,
+     "fim": 14.933
+    },
+    {
+     "texto": "por",
+     "inicio": 14.933,
+     "fim": 15.102
+    },
+    {
+     "texto": "rato",
+     "inicio": 15.102,
+     "fim": 15.382
+    },
+    {
+     "texto": "morto.",
+     "inicio": 15.382,
+     "fim": 15.793
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "texto": "Veio rato de todo lado. Inclusive de fora, trazido só pelo prêmio.",
+   "inicio": 16.027,
+   "fim": 20.585,
+   "palavras": [
+    {
+     "texto": "Veio",
+     "inicio": 16.027,
+     "fim": 16.412
+    },
+    {
+     "texto": "rato",
+     "inicio": 16.412,
+     "fim": 16.786
+    },
+    {
+     "texto": "de",
+     "inicio": 16.786,
+     "fim": 16.916
+    },
+    {
+     "texto": "todo",
+     "inicio": 16.916,
+     "fim": 17.365
+    },
+    {
+     "texto": "lado.",
+     "inicio": 17.365,
+     "fim": 17.757
+    },
+    {
+     "texto": "Inclusive",
+     "inicio": 18.057,
+     "fim": 18.524
+    },
+    {
+     "texto": "de",
+     "inicio": 18.524,
+     "fim": 18.673
+    },
+    {
+     "texto": "fora,",
+     "inicio": 18.673,
+     "fim": 18.991
+    },
+    {
+     "texto": "trazido",
+     "inicio": 19.215,
+     "fim": 19.589
+    },
+    {
+     "texto": "só",
+     "inicio": 19.589,
+     "fim": 19.907
+    },
+    {
+     "texto": "pelo",
+     "inicio": 19.907,
+     "fim": 20.094
+    },
+    {
+     "texto": "prêmio.",
+     "inicio": 20.094,
+     "fim": 20.524
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "texto": "Segundo o historiador Michael Vann, a certa altura passou a valer só o rabo, pra ninguém empilhar bicho morto na prefeitura.",
+   "inicio": 20.745,
+   "fim": 27.225,
+   "palavras": [
+    {
+     "texto": "Segundo",
+     "inicio": 20.745,
+     "fim": 21.138
+    },
+    {
+     "texto": "o",
+     "inicio": 21.138,
+     "fim": 21.213
+    },
+    {
+     "texto": "historiador",
+     "inicio": 21.213,
+     "fim": 21.643
+    },
+    {
+     "texto": "Michael",
+     "inicio": 21.643,
+     "fim": 21.998
+    },
+    {
+     "texto": "Vann,",
+     "inicio": 21.998,
+     "fim": 22.428
+    },
+    {
+     "texto": "a",
+     "inicio": 22.69,
+     "fim": 22.746
+    },
+    {
+     "texto": "certa",
+     "inicio": 22.746,
+     "fim": 22.914
+    },
+    {
+     "texto": "altura",
+     "inicio": 22.914,
+     "fim": 23.288
+    },
+    {
+     "texto": "passou",
+     "inicio": 23.288,
+     "fim": 23.643
+    },
+    {
+     "texto": "a",
+     "inicio": 23.643,
+     "fim": 23.774
+    },
+    {
+     "texto": "valer",
+     "inicio": 23.774,
+     "fim": 24.054
+    },
+    {
+     "texto": "só",
+     "inicio": 24.054,
+     "fim": 24.316
+    },
+    {
+     "texto": "o",
+     "inicio": 24.316,
+     "fim": 24.428
+    },
+    {
+     "texto": "rabo,",
+     "inicio": 24.428,
+     "fim": 24.914
+    },
+    {
+     "texto": "pra",
+     "inicio": 24.914,
+     "fim": 25.064
+    },
+    {
+     "texto": "ninguém",
+     "inicio": 25.064,
+     "fim": 25.363
+    },
+    {
+     "texto": "empilhar",
+     "inicio": 25.363,
+     "fim": 25.849
+    },
+    {
+     "texto": "bicho",
+     "inicio": 25.849,
+     "fim": 26.129
+    },
+    {
+     "texto": "morto",
+     "inicio": 26.129,
+     "fim": 26.522
+    },
+    {
+     "texto": "na",
+     "inicio": 26.522,
+     "fim": 26.559
+    },
+    {
+     "texto": "prefeitura.",
+     "inicio": 26.559,
+     "fim": 27.101
+    }
+   ]
+  },
+  {
+   "id": "f07",
+   "texto": "E aí apareceram, perto da cidade, ratos vivos. Sem rabo.",
+   "inicio": 27.385,
+   "fim": 31.587,
+   "palavras": [
+    {
+     "texto": "E",
+     "inicio": 27.385,
+     "fim": 27.517
+    },
+    {
+     "texto": "aí",
+     "inicio": 27.517,
+     "fim": 27.704
+    },
+    {
+     "texto": "apareceram,",
+     "inicio": 27.704,
+     "fim": 28.414
+    },
+    {
+     "texto": "perto",
+     "inicio": 28.545,
+     "fim": 28.732
+    },
+    {
+     "texto": "da",
+     "inicio": 28.732,
+     "fim": 28.937
+    },
+    {
+     "texto": "cidade,",
+     "inicio": 28.937,
+     "fim": 29.33
+    },
+    {
+     "texto": "ratos",
+     "inicio": 29.648,
+     "fim": 30.059
+    },
+    {
+     "texto": "vivos.",
+     "inicio": 30.059,
+     "fim": 30.657
+    },
+    {
+     "texto": "Sem",
+     "inicio": 30.825,
+     "fim": 31.124
+    },
+    {
+     "texto": "rabo.",
+     "inicio": 31.124,
+     "fim": 31.517
+    }
+   ]
+  },
+  {
+   "id": "f08",
+   "texto": "A conta é simples. Rato morto paga uma vez. Rato solto faz filhote, e filhote tem rabo.",
+   "inicio": 31.747,
+   "fim": 37.471,
+   "palavras": [
+    {
+     "texto": "A",
+     "inicio": 31.747,
+     "fim": 31.897
+    },
+    {
+     "texto": "conta",
+     "inicio": 31.897,
+     "fim": 32.047
+    },
+    {
+     "texto": "é",
+     "inicio": 32.047,
+     "fim": 32.178
+    },
+    {
+     "texto": "simples.",
+     "inicio": 32.178,
+     "fim": 32.496
+    },
+    {
+     "texto": "Rato",
+     "inicio": 32.888,
+     "fim": 33.15
+    },
+    {
+     "texto": "morto",
+     "inicio": 33.15,
+     "fim": 33.542
+    },
+    {
+     "texto": "paga",
+     "inicio": 33.542,
+     "fim": 33.841
+    },
+    {
+     "texto": "uma",
+     "inicio": 33.841,
+     "fim": 33.953
+    },
+    {
+     "texto": "vez.",
+     "inicio": 33.953,
+     "fim": 34.215
+    },
+    {
+     "texto": "Rato",
+     "inicio": 34.552,
+     "fim": 34.907
+    },
+    {
+     "texto": "solto",
+     "inicio": 34.907,
+     "fim": 35.337
+    },
+    {
+     "texto": "faz",
+     "inicio": 35.337,
+     "fim": 35.524
+    },
+    {
+     "texto": "filhote,",
+     "inicio": 35.524,
+     "fim": 36.028
+    },
+    {
+     "texto": "e",
+     "inicio": 36.271,
+     "fim": 36.346
+    },
+    {
+     "texto": "filhote",
+     "inicio": 36.346,
+     "fim": 36.813
+    },
+    {
+     "texto": "tem",
+     "inicio": 36.813,
+     "fim": 37.019
+    },
+    {
+     "texto": "rabo.",
+     "inicio": 37.019,
+     "fim": 37.393
+    }
+   ]
+  },
+  {
+   "id": "f09",
+   "texto": "E um inspetor achou até uma criação de ratos, num vilarejo vizinho.",
+   "inicio": 37.631,
+   "fim": 41.271,
+   "palavras": [
+    {
+     "texto": "E",
+     "inicio": 37.631,
+     "fim": 37.725
+    },
+    {
+     "texto": "um",
+     "inicio": 37.725,
+     "fim": 37.819
+    },
+    {
+     "texto": "inspetor",
+     "inicio": 37.819,
+     "fim": 38.286
+    },
+    {
+     "texto": "achou",
+     "inicio": 38.286,
+     "fim": 38.566
+    },
+    {
+     "texto": "até",
+     "inicio": 38.566,
+     "fim": 38.735
+    },
+    {
+     "texto": "uma",
+     "inicio": 38.735,
+     "fim": 38.865
+    },
+    {
+     "texto": "criação",
+     "inicio": 38.865,
+     "fim": 39.408
+    },
+    {
+     "texto": "de",
+     "inicio": 39.408,
+     "fim": 39.52
+    },
+    {
+     "texto": "ratos,",
+     "inicio": 39.52,
+     "fim": 40.08
+    },
+    {
+     "texto": "num",
+     "inicio": 40.099,
+     "fim": 40.249
+    },
+    {
+     "texto": "vilarejo",
+     "inicio": 40.249,
+     "fim": 40.697
+    },
+    {
+     "texto": "vizinho.",
+     "inicio": 40.697,
+     "fim": 41.146
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "texto": "A cidade queria menos rato. Mas pagava por rabo.",
+   "inicio": 41.431,
+   "fim": 44.619,
+   "palavras": [
+    {
+     "texto": "A",
+     "inicio": 41.431,
+     "fim": 41.545
+    },
+    {
+     "texto": "cidade",
+     "inicio": 41.545,
+     "fim": 41.9
+    },
+    {
+     "texto": "queria",
+     "inicio": 41.9,
+     "fim": 42.218
+    },
+    {
+     "texto": "menos",
+     "inicio": 42.218,
+     "fim": 42.629
+    },
+    {
+     "texto": "rato.",
+     "inicio": 42.629,
+     "fim": 43.097
+    },
+    {
+     "texto": "Mas",
+     "inicio": 43.34,
+     "fim": 43.527
+    },
+    {
+     "texto": "pagava",
+     "inicio": 43.527,
+     "fim": 44.013
+    },
+    {
+     "texto": "por",
+     "inicio": 44.013,
+     "fim": 44.2
+    },
+    {
+     "texto": "rabo.",
+     "inicio": 44.2,
+     "fim": 44.536
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "texto": "No seu trabalho, qual é o rabo de rato que você entrega?",
+   "inicio": 44.779,
+   "fim": 47.626,
+   "palavras": [
+    {
+     "texto": "No",
+     "inicio": 44.779,
+     "fim": 44.892
+    },
+    {
+     "texto": "seu",
+     "inicio": 44.892,
+     "fim": 45.004
+    },
+    {
+     "texto": "trabalho,",
+     "inicio": 45.004,
+     "fim": 45.453
+    },
+    {
+     "texto": "qual",
+     "inicio": 45.677,
+     "fim": 45.827
+    },
+    {
+     "texto": "é",
+     "inicio": 45.827,
+     "fim": 45.976
+    },
+    {
+     "texto": "o",
+     "inicio": 45.976,
+     "fim": 46.051
+    },
+    {
+     "texto": "rabo",
+     "inicio": 46.051,
+     "fim": 46.369
+    },
+    {
+     "texto": "de",
+     "inicio": 46.369,
+     "fim": 46.462
+    },
+    {
+     "texto": "rato",
+     "inicio": 46.462,
+     "fim": 46.78
+    },
+    {
+     "texto": "que",
+     "inicio": 46.78,
+     "fim": 46.892
+    },
+    {
+     "texto": "você",
+     "inicio": 46.892,
+     "fim": 47.079
+    },
+    {
+     "texto": "entrega?",
+     "inicio": 47.079,
+     "fim": 47.546
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "animacao-com-ia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Curso aberto de animação com IA: aulas em português, kit de código e exemplos prontos.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "kit": "node kit/index.mjs",
+    "doutor": "node kit/index.mjs doutor",
+    "novo": "node kit/index.mjs novo",
+    "voz": "node kit/index.mjs voz",
+    "conferir": "node kit/index.mjs conferir",
+    "previa": "node kit/index.mjs previa",
+    "quadros": "node kit/index.mjs quadros",
+    "trilha": "node kit/index.mjs trilha",
+    "som": "node kit/index.mjs som",
+    "legenda": "node kit/index.mjs legenda",
+    "render": "node kit/index.mjs render",
+    "revisar": "node kit/index.mjs revisar",
+    "tudo": "node kit/index.mjs tudo",
+    "teste": "node --test kit/testes/kit.test.mjs",
+    "test": "npm run -s teste",
+    "site": "vitepress dev",
+    "site:montar": "vitepress build",
+    "site:ver": "vitepress preview"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.1.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  },
+  "author": "Jean Lucas de Carvalho",
+  "repository": "github:jlcarvalho/animacao-com-ia"
+}
